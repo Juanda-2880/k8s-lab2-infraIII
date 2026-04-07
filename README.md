@@ -138,10 +138,11 @@ sudo systemctl enable docker
 docker --version
 ```
 
-<!-- CAPTURA: Salida de docker --version confirmando la instalación exitosa -->
 
-![Instalación de Docker](./screenshots/04-instalacion-docker.png)
 
+![INSTALACIONDOCKER](https://github.com/user-attachments/assets/dff7c822-190e-4bf2-abfd-50adb0b88991)
+
+![DOCKERSTATUS](https://github.com/user-attachments/assets/46151ef0-b7c2-4664-b4a8-99bdcd274d3c)
 ---
 
 ### Fase 5 — Construcción de la Imagen Docker
@@ -160,9 +161,6 @@ docker images
 ```
 
 
-![INSTALACIONDOCKER](https://github.com/user-attachments/assets/dff7c822-190e-4bf2-abfd-50adb0b88991)
-
-![DOCKERSTATUS](https://github.com/user-attachments/assets/46151ef0-b7c2-4664-b4a8-99bdcd274d3c)
 
 
 ---![BUILD](https://github.com/user-attachments/assets/ea889d84-69b2-40c8-aae3-f254f5ba8917)
